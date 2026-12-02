@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Professional portfolio of Yolibert Mendoza — construction project manager, estimator and quantity surveyor.">
+  <title>Yolibert Mendoza | Construction Professional</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Yolibert Mendoza home">
+      <span class="brand-mark">YM</span>
+      <span><strong>Yolibert Mendoza</strong><small>Construction Professional</small></span>
+    </a>
+    <nav class="primary-nav" id="primary-nav" role="tablist" aria-label="Portfolio sections">
+      <button class="nav-tab active" role="tab" aria-selected="true" data-tab-target="home">Home</button>
+      <button class="nav-tab" role="tab" aria-selected="false" data-tab-target="experience">Experience</button>
+      <button class="nav-tab" role="tab" aria-selected="false" data-tab-target="work">Work Samples</button>
+      <button class="nav-tab" role="tab" aria-selected="false" data-tab-target="credentials">Education & Skills</button>
+      <button class="nav-tab" role="tab" aria-selected="false" data-tab-target="contact">Contact</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero tab-panel active" id="home-panel" data-panel="home" role="tabpanel" aria-labelledby="hero-title">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Construction Project Manager · Estimator · Quantity Surveyor</p>
+          <h1 id="hero-title">Yolibert Mendoza</h1>
+          <p class="hero-intro">Construction professional with 7+ years in project management, estimating, quantity surveying and site coordination across residential, commercial and government projects.</p>
+          <div class="skill-tags"><span>Project Management</span><span>Quantity Takeoffs</span><span>Cost Estimation</span><span>Scheduling</span></div>
+          <div class="hero-actions">
+            <button class="button button-primary" type="button" data-tab-target="experience">Experience & projects <span>→</span></button>
+            <button class="button button-ghost" type="button" data-tab-target="work">Work samples</button>
+          </div>
+          <dl class="hero-stats">
+            <div><dt>7+</dt><dd>Years of experience</dd></div>
+            <div class="scopes-stat">
+              <dt>Scopes of work</dt>
+              <dd class="scope-tags"><span>CSA</span><span>MEPFS</span><span>Land Development</span></dd>
+            </div>
+          </dl>
+        </div>
+        <div class="hero-visual" aria-label="Cool Suites Towers A and B project photo">
+          <div class="hero-frame">
+            <img src="assets/project-photos/experience-page-7-1.jpg" alt="Cool Suites Towers A and B in Tagaytay">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience tab-panel" id="experience" data-panel="experience" role="tabpanel" hidden>
+      <div class="section-heading heading-light">
+        <p class="eyebrow">Project Experience</p>
+        <h2>Experience</h2>
+      </div>
+      <nav class="experience-project-tabs" id="experience-project-tabs" aria-label="Jump to a project"></nav>
+      <div class="experience-detail" id="experience-detail"></div>
+    </section>
+
+    <section class="section work tab-panel" id="work" data-panel="work" role="tabpanel" hidden>
+      <div class="section-heading">
+        <p class="eyebrow">Numbered Work Samples</p>
+        <h2>Documents</h2>
+      </div>
+      <div class="filter-row" id="document-filters" role="group" aria-label="Filter work samples">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="estimating">Estimating & QS</button>
+        <button class="filter" data-filter="planning">Planning & Management</button>
+        <button class="filter" data-filter="plans">Technical Plans</button>
+        <button class="filter" data-filter="certificates">Certificates</button>
+        <button class="filter" data-filter="construction">Construction Documents</button>
+      </div>
+      <div class="document-grid" id="document-grid"></div>
+      <div class="document-pagination" id="document-pagination" aria-label="Document pages"></div>
+    </section>
+
+    <section class="section credentials tab-panel" id="credentials" data-panel="credentials" role="tabpanel" hidden>
+      <div class="section-heading heading-light">
+        <p class="eyebrow">Education & Skills</p>
+        <h2>Credentials</h2>
+      </div>
+      <div class="credentials-grid">
+        <article class="education-card">
+          <span class="card-index">01</span>
+          <p>Education</p>
+          <h3>Bachelor of Technology<br>Major in Civil Engineering</h3>
+          <p>Technological University of the Philippines<br>Cavite Campus · 2014–2019</p>
+        </article>
+        <article class="certificate-card">
+          <span class="card-index">02</span>
+          <p>Professional certificates</p>
+          <div class="certificate-links" id="certificate-links"></div>
+        </article>
+        <article class="software-card">
+          <span class="card-index">03</span>
+          <p>Software</p>
+          <div class="software-list">
+            <span>AutoCAD</span><span>PlanSwift</span><span>Bluebeam Revu</span><span>SketchUp</span>
+            <span>Microsoft Project</span><span>Microsoft Excel</span><span>Microsoft Word</span><span>Microsoft PowerPoint</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact tab-panel" id="contact" data-panel="contact" role="tabpanel" hidden>
+      <div class="contact-grid">
+        <div>
+          <p class="eyebrow">Contact Details</p>
+          <h2>Contact</h2>
+        </div>
+        <div class="contact-details">
+          <a class="contact-link" href="mailto:yolibert.mendoza23@gmail.com">yolibert.mendoza23@gmail.com <span>↗</span></a>
+          <a class="contact-link" href="tel:+639621675780">+63 962 167 5780 <span>↗</span></a>
+          <a class="contact-link" href="https://www.linkedin.com/in/yolibert-mendoza-102636296" target="_blank" rel="noopener">LinkedIn Profile <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Yolibert Mendoza</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <div class="pdf-modal" id="pdf-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="PDF preview">
+    <div class="modal-bar">
+      <strong id="modal-title">Document preview</strong>
+      <div><a id="modal-open" href="#" target="_blank" rel="noopener">Open PDF ↗</a><button id="modal-close" aria-label="Close preview">×</button></div>
+    </div>
+    <iframe id="pdf-frame" title="PDF document preview"></iframe>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
