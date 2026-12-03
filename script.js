@@ -57,10 +57,11 @@ experienceDetailEl.innerHTML=experience.map((item,index)=>`<article class="exper
 
 const docEl=document.getElementById("document-grid");
 const paginationEl=document.getElementById("document-pagination");
+const documentRevision="3c8092f";
 let currentFilter="all";
 function renderDocs(){
   const visible=documents.filter(d=>currentFilter==="all"||d.filter.split(",").includes(currentFilter));
-  docEl.innerHTML=visible.map(d=>`<article class="document-card" role="button" tabindex="0" data-index="${documents.indexOf(d)}"><div class="document-preview"><img src="assets/document-previews/${d.folder}/${encodeURI(d.file.replace(/\.pdf$/i,".jpg"))}" alt="Preview: ${d.title}" loading="lazy"></div><div class="document-body"><div class="document-category">${d.category}</div><h3>${d.title}</h3><p>${d.desc}</p><span class="document-open">VIEW DOCUMENT ↗</span></div></article>`).join("");
+  docEl.innerHTML=visible.map(d=>`<article class="document-card" role="button" tabindex="0" data-index="${documents.indexOf(d)}"><div class="document-preview"><img src="assets/document-previews/${d.folder}/${encodeURI(d.file.replace(/\.pdf$/i,".jpg"))}?rev=${documentRevision}" alt="Preview: ${d.title}" loading="lazy"></div><div class="document-body"><div class="document-category">${d.category}</div><h3>${d.title}</h3><p>${d.desc}</p><span class="document-open">VIEW DOCUMENT ↗</span></div></article>`).join("");
   docEl.querySelectorAll(".document-card").forEach(card=>{
     const open=()=>openPdf(documents[Number(card.dataset.index)]);
     card.addEventListener("click",open);
@@ -83,7 +84,7 @@ certEl.innerHTML=documents.filter(d=>d.filter==="certificates").map(d=>`<button 
 certEl.querySelectorAll(".certificate-open").forEach(button=>button.addEventListener("click",()=>openPdf(documents[Number(button.dataset.certificate)])));
 
 const modal=document.getElementById("pdf-modal"), frame=document.getElementById("pdf-frame"), modalTitle=document.getElementById("modal-title");
-function openPdf(d){const path=`assets/documents/${d.folder}/${encodeURI(d.file)}`;modalTitle.textContent=d.title;frame.src=path+"#toolbar=0&navpanes=0&scrollbar=1&view=FitH";modal.classList.add("open");modal.setAttribute("aria-hidden","false");document.body.style.overflow="hidden"}
+function openPdf(d){const path=`assets/documents/${d.folder}/${encodeURI(d.file)}?rev=${documentRevision}`;modalTitle.textContent=d.title;frame.src=path+"#toolbar=0&navpanes=0&scrollbar=1&view=FitH";modal.classList.add("open");modal.setAttribute("aria-hidden","false");document.body.style.overflow="hidden"}
 function closePdf(){modal.classList.remove("open");modal.setAttribute("aria-hidden","true");frame.src="";document.body.style.overflow=""}
 document.getElementById("modal-close").addEventListener("click",closePdf);
 modal.addEventListener("click",e=>{if(e.target===modal)closePdf()});
